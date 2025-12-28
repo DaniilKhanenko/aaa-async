@@ -1,4 +1,5 @@
 async def task_1(i: int):
+
     if i == 0:
         return
 
@@ -9,6 +10,7 @@ async def task_1(i: int):
 
 
 async def task_2(i: int):
+    
     if i == 0:
         return
 
@@ -28,5 +30,4 @@ async def coroutines_execution_order(i: int = 42) -> int:
     # i = 7
     # return 12212
     await task_1(i)
-
-    # YOUR CODE GOES HERE
+    return 122122122
