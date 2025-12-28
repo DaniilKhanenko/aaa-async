@@ -7,10 +7,13 @@ async def await_my_func(f: Callable[..., Coroutine] | Task | Coroutine) -> Any:
     # её выполнения.
 
     if isinstance(f, Callable):
-        # YOUR CODE GOES HERE
+        result = await f()
+        return result
     elif isinstance(f, Task):
-        # YOUR CODE GOES HERE
+        result = await f
+        return result
     elif isinstance(f, Coroutine):
-        # YOUR CODE GOES HERE
+        result = await f
+        return result
     else:
         raise ValueError('invalid argument')
